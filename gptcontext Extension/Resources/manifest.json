@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "gptcontext",
+    "version": "1.0",
+    "description": "Trim and export ChatGPT conversation tails.",
+    "icons": {
+        "48": "icon-48.png",
+        "96": "icon-96.png",
+        "128": "icon-128.png"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://chatgpt.com/*",
+                "https://chat.openai.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
