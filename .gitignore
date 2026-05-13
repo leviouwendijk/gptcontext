@@ -1,0 +1,25 @@
+xcuserdata/
+*.xcuserstate
+
+.build/
+build/
+DerivedData/
+.swiftpm/
+.DS_Store
+
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+.env
+
+# gm defaults
+.index-build/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+.env.*
+.env/*
+compiled.pkl
+/compiled.pkl
+**/compiled.pkl
