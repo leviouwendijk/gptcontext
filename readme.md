@@ -1,7 +1,7 @@
 # gptcontext
 
 ## background
-Made this because the web interface of ChatGPTo is just horrendous. Even just after a few turns of messages, especially the input typing delays are excruciating.
+Made this because the web interface of ChatGPT is just horrendous. Even just after a few turns of messages, especially the input typing delays are excruciating.
 
 This is a well-documented issue by now, and people keep coming up with all kinds of workarounds to solve it. 
 
